@@ -1,0 +1,29 @@
+
+nazev_pokusu = "vlastni_v2"
+
+[data]
+soubor = "data/bila_velryba.txt"
+validace = 0.1
+
+[tokenizer]
+druh = "bpe"
+slovnik = 3000
+
+[model]
+vrstvy = 6
+hlavy = 6
+sirka = 192
+kontext = 128
+dropout = 0.1
+
+[trenink]
+epochy = 25
+max_minut = 30
+davka = 32
+uceni = 0.002
+seed = 42
+
+[ukazka]
+zacatek = "Kapitán Achab"
+delka = 200
+teplota = 0.8
